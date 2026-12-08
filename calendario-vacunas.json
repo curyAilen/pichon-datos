@@ -1,0 +1,88 @@
+{
+  "format": 1,
+  "version": 1,
+  "name": "Calendario Nacional de Vacunación 2026",
+  "source": "https://www.argentina.gob.ar/salud/vacunas",
+  "published": "2026-03-10",
+  "changes": "Primera versión: Calendario Nacional de Vacunación 2026 del Ministerio de Salud.",
+  "vaccines": {
+    "bcg": { "name": "BCG", "prevents": "Previene las formas graves de tuberculosis. Se aplica antes de salir de la maternidad." },
+    "hepb": { "name": "Hepatitis B", "prevents": "Previene la hepatitis B, una infección del hígado. La primera dosis va en las primeras 12 horas de vida." },
+    "neumo": { "name": "Neumococo conjugada", "prevents": "Previene meningitis, neumonía y sepsis (infección generalizada) causadas por el neumococo." },
+    "quintuple": { "name": "Quíntuple", "prevents": "También se llama pentavalente. Previene difteria, tétanos, tos convulsa, hepatitis B y las infecciones por Haemophilus influenzae b." },
+    "ipv": { "name": "IPV (Salk)", "prevents": "Previene la poliomielitis (parálisis infantil). Es una vacuna inyectable." },
+    "rota": { "name": "Rotavirus", "prevents": "Previene las diarreas graves por rotavirus. Son gotitas por boca y tiene edad máxima para darse." },
+    "mening": { "name": "Meningococo", "prevents": "Previene meningitis y sepsis por meningococo (tipos A, C, Y y W)." },
+    "gripe": { "name": "Antigripal", "prevents": "Previene la gripe y sus complicaciones. Se da todos los años en la campaña de otoño e invierno. El primer año van 2 dosis, con 4 semanas entre una y otra." },
+    "hepa": { "name": "Hepatitis A", "prevents": "Previene la hepatitis A, una infección del hígado que se contagia por agua o alimentos." },
+    "triple-viral": { "name": "Triple viral", "prevents": "Previene sarampión, rubéola y paperas." },
+    "varicela": { "name": "Varicela", "prevents": "Previene la varicela." },
+    "dtp": { "name": "Triple bacteriana celular", "prevents": "Refuerzo contra difteria, tétanos y tos convulsa (DTP)." },
+    "dtpa": { "name": "Triple bacteriana acelular", "prevents": "Refuerzo contra difteria, tétanos y tos convulsa (dTpa)." },
+    "vph": { "name": "VPH", "prevents": "Virus del papiloma humano. Previene infecciones que con los años pueden causar algunos cánceres. Va para varones y mujeres." },
+    "fiebre-amarilla": { "name": "Fiebre amarilla", "prevents": "Sólo para quienes viven en zonas de riesgo del país. Consultá antes con el equipo de salud." }
+  },
+  "stages": [
+    { "id": "nacer", "label": "Al nacer" },
+    { "id": "2m", "label": "2 meses" },
+    { "id": "3m", "label": "3 meses" },
+    { "id": "4m", "label": "4 meses" },
+    { "id": "5m", "label": "5 meses" },
+    { "id": "6m", "label": "6 meses" },
+    { "id": "12m", "label": "12 meses" },
+    { "id": "15m", "label": "15 meses" },
+    { "id": "15-18m", "label": "15 a 18 meses" },
+    { "id": "18m", "label": "18 meses" },
+    { "id": "gripe-2", "label": "Segundo año" },
+    { "id": "5a", "label": "Ingreso escolar (5 años)" },
+    { "id": "11a", "label": "11 años" }
+  ],
+  "doses": [
+    { "id": "bcg-1", "vaccine": "bcg", "label": "Única dosis", "stage": "nacer", "when": { "months": 0 }, "note": "Antes de salir de la maternidad." },
+    { "id": "hepb-1", "vaccine": "hepb", "label": "Dosis neonatal", "stage": "nacer", "when": { "months": 0 }, "note": "En las primeras 12 horas de vida." },
+
+    { "id": "neumo-1", "vaccine": "neumo", "label": "1ª dosis", "stage": "2m", "when": { "months": 2 } },
+    { "id": "quintuple-1", "vaccine": "quintuple", "label": "1ª dosis", "stage": "2m", "when": { "months": 2 } },
+    { "id": "ipv-1", "vaccine": "ipv", "label": "1ª dosis", "stage": "2m", "when": { "months": 2 } },
+    { "id": "rota-1", "vaccine": "rota", "label": "1ª dosis", "stage": "2m", "when": { "months": 2, "lastChanceDays": 104 }, "note": "Tiene que darse antes de las 14 semanas y 6 días de vida." },
+
+    { "id": "mening-1", "vaccine": "mening", "label": "1ª dosis", "stage": "3m", "when": { "months": 3 } },
+
+    { "id": "neumo-2", "vaccine": "neumo", "label": "2ª dosis", "stage": "4m", "when": { "months": 4 } },
+    { "id": "quintuple-2", "vaccine": "quintuple", "label": "2ª dosis", "stage": "4m", "when": { "months": 4 } },
+    { "id": "ipv-2", "vaccine": "ipv", "label": "2ª dosis", "stage": "4m", "when": { "months": 4 } },
+    { "id": "rota-2", "vaccine": "rota", "label": "2ª dosis", "stage": "4m", "when": { "months": 4, "lastChanceDays": 168 }, "note": "Tiene que darse antes de los 6 meses de vida." },
+
+    { "id": "mening-2", "vaccine": "mening", "label": "2ª dosis", "stage": "5m", "when": { "months": 5 } },
+
+    { "id": "quintuple-3", "vaccine": "quintuple", "label": "3ª dosis", "stage": "6m", "when": { "months": 6 } },
+    { "id": "ipv-3", "vaccine": "ipv", "label": "3ª dosis", "stage": "6m", "when": { "months": 6 } },
+    { "id": "gripe-1", "vaccine": "gripe", "label": "1ª dosis", "stage": "6m", "when": { "months": 6 }, "note": "En la campaña de otoño e invierno." },
+    { "id": "gripe-2", "vaccine": "gripe", "label": "2ª dosis", "stage": "6m", "when": { "months": 6, "plusDays": 28, "afterDose": "gripe-1" }, "note": "4 semanas después de la 1ª dosis." },
+
+    { "id": "neumo-3", "vaccine": "neumo", "label": "Refuerzo", "stage": "12m", "when": { "months": 12 } },
+    { "id": "hepa-1", "vaccine": "hepa", "label": "Única dosis", "stage": "12m", "when": { "months": 12 } },
+    { "id": "triple-viral-1", "vaccine": "triple-viral", "label": "1ª dosis", "stage": "12m", "when": { "months": 12 } },
+
+    { "id": "mening-3", "vaccine": "mening", "label": "Refuerzo", "stage": "15m", "when": { "months": 15 } },
+    { "id": "varicela-1", "vaccine": "varicela", "label": "1ª dosis", "stage": "15m", "when": { "months": 15 } },
+
+    { "id": "quintuple-4", "vaccine": "quintuple", "label": "1er refuerzo", "stage": "15-18m", "when": { "months": 15, "untilMonths": 18 } },
+    { "id": "triple-viral-2", "vaccine": "triple-viral", "label": "2ª dosis", "stage": "15-18m", "when": { "months": 15, "untilMonths": 18 }, "bornFrom": "2024-07-01" },
+    { "id": "triple-viral-2", "vaccine": "triple-viral", "label": "2ª dosis", "stage": "5a", "when": { "yearOfAge": 5 }, "bornBefore": "2024-07-01" },
+
+    { "id": "fiebre-amarilla-1", "vaccine": "fiebre-amarilla", "label": "1ª dosis", "stage": "18m", "when": { "months": 18 }, "riskZone": true },
+
+    { "id": "gripe-3", "vaccine": "gripe", "label": "Dosis anual", "stage": "gripe-2", "when": { "fluCampaignAfterMonths": 12, "untilMonths": 24 }, "note": "En la campaña de otoño e invierno, antes de los 2 años." },
+
+    { "id": "ipv-4", "vaccine": "ipv", "label": "Refuerzo", "stage": "5a", "when": { "yearOfAge": 5 } },
+    { "id": "varicela-2", "vaccine": "varicela", "label": "2ª dosis", "stage": "5a", "when": { "yearOfAge": 5 } },
+    { "id": "dtp-1", "vaccine": "dtp", "label": "2º refuerzo", "stage": "5a", "when": { "yearOfAge": 5 } },
+
+    { "id": "mening-4", "vaccine": "mening", "label": "Única dosis", "stage": "11a", "when": { "yearOfAge": 11 } },
+    { "id": "dtpa-1", "vaccine": "dtpa", "label": "Refuerzo", "stage": "11a", "when": { "yearOfAge": 11 } },
+    { "id": "vph-1", "vaccine": "vph", "label": "Única dosis", "stage": "11a", "when": { "yearOfAge": 11 } },
+    { "id": "fiebre-amarilla-2", "vaccine": "fiebre-amarilla", "label": "Refuerzo", "stage": "11a", "when": { "yearOfAge": 11 }, "riskZone": true, "note": "Si la 1ª dosis fue antes de los 2 años." }
+  ],
+  "campaigns": []
+}
