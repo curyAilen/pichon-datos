@@ -1,15 +1,16 @@
 {
   "format": 1,
-  "version": 1,
+  "version": 2,
   "name": "Calendario Nacional de Vacunación 2026",
   "source": "https://www.argentina.gob.ar/salud/vacunas",
-  "published": "2026-03-10",
-  "changes": "Primera versión: Calendario Nacional de Vacunación 2026 del Ministerio de Salud.",
+  "published": "2026-11-02",
+  "changes": "Desde 2028 la hexavalente reemplaza a la quíntuple y a la IPV (Salk) a los 2, 4, 6 y 15-18 meses, sólo para bebés nacidos desde el 1 de enero de 2028. Para los nacidos antes no cambia nada.",
   "vaccines": {
     "bcg": { "name": "BCG", "prevents": "Previene las formas graves de tuberculosis. Se aplica antes de salir de la maternidad." },
     "hepb": { "name": "Hepatitis B", "prevents": "Previene la hepatitis B, una infección del hígado. La primera dosis va en las primeras 12 horas de vida." },
     "neumo": { "name": "Neumococo conjugada", "prevents": "Previene meningitis, neumonía y sepsis (infección generalizada) causadas por el neumococo." },
     "quintuple": { "name": "Quíntuple", "prevents": "También se llama pentavalente. Previene difteria, tétanos, tos convulsa, hepatitis B y las infecciones por Haemophilus influenzae b." },
+    "hexavalente": { "name": "Hexavalente", "prevents": "Una sola vacuna que previene difteria, tétanos, tos convulsa, hepatitis B, poliomielitis y las infecciones por Haemophilus influenzae b. Es para los nacidos desde el 1 de enero de 2028 y reemplaza a la quíntuple y a la IPV." },
     "ipv": { "name": "IPV (Salk)", "prevents": "Previene la poliomielitis (parálisis infantil). Es una vacuna inyectable." },
     "rota": { "name": "Rotavirus", "prevents": "Previene las diarreas graves por rotavirus. Son gotitas por boca y tiene edad máxima para darse." },
     "mening": { "name": "Meningococo", "prevents": "Previene meningitis y sepsis por meningococo (tipos A, C, Y y W)." },
@@ -42,21 +43,24 @@
     { "id": "hepb-1", "vaccine": "hepb", "label": "Dosis neonatal", "stage": "nacer", "when": { "months": 0 }, "note": "En las primeras 12 horas de vida." },
 
     { "id": "neumo-1", "vaccine": "neumo", "label": "1ª dosis", "stage": "2m", "when": { "months": 2 } },
-    { "id": "quintuple-1", "vaccine": "quintuple", "label": "1ª dosis", "stage": "2m", "when": { "months": 2 } },
-    { "id": "ipv-1", "vaccine": "ipv", "label": "1ª dosis", "stage": "2m", "when": { "months": 2 } },
+    { "id": "quintuple-1", "vaccine": "quintuple", "label": "1ª dosis", "stage": "2m", "when": { "months": 2 }, "bornBefore": "2028-01-01" },
+    { "id": "ipv-1", "vaccine": "ipv", "label": "1ª dosis", "stage": "2m", "when": { "months": 2 }, "bornBefore": "2028-01-01" },
+    { "id": "hexavalente-1", "vaccine": "hexavalente", "label": "1ª dosis", "stage": "2m", "when": { "months": 2 }, "bornFrom": "2028-01-01" },
     { "id": "rota-1", "vaccine": "rota", "label": "1ª dosis", "stage": "2m", "when": { "months": 2, "lastChanceDays": 104 }, "note": "Tiene que darse antes de las 14 semanas y 6 días de vida." },
 
     { "id": "mening-1", "vaccine": "mening", "label": "1ª dosis", "stage": "3m", "when": { "months": 3 } },
 
     { "id": "neumo-2", "vaccine": "neumo", "label": "2ª dosis", "stage": "4m", "when": { "months": 4 } },
-    { "id": "quintuple-2", "vaccine": "quintuple", "label": "2ª dosis", "stage": "4m", "when": { "months": 4 } },
-    { "id": "ipv-2", "vaccine": "ipv", "label": "2ª dosis", "stage": "4m", "when": { "months": 4 } },
+    { "id": "quintuple-2", "vaccine": "quintuple", "label": "2ª dosis", "stage": "4m", "when": { "months": 4 }, "bornBefore": "2028-01-01" },
+    { "id": "ipv-2", "vaccine": "ipv", "label": "2ª dosis", "stage": "4m", "when": { "months": 4 }, "bornBefore": "2028-01-01" },
+    { "id": "hexavalente-2", "vaccine": "hexavalente", "label": "2ª dosis", "stage": "4m", "when": { "months": 4 }, "bornFrom": "2028-01-01" },
     { "id": "rota-2", "vaccine": "rota", "label": "2ª dosis", "stage": "4m", "when": { "months": 4, "lastChanceDays": 168 }, "note": "Tiene que darse antes de los 6 meses de vida." },
 
     { "id": "mening-2", "vaccine": "mening", "label": "2ª dosis", "stage": "5m", "when": { "months": 5 } },
 
-    { "id": "quintuple-3", "vaccine": "quintuple", "label": "3ª dosis", "stage": "6m", "when": { "months": 6 } },
-    { "id": "ipv-3", "vaccine": "ipv", "label": "3ª dosis", "stage": "6m", "when": { "months": 6 } },
+    { "id": "quintuple-3", "vaccine": "quintuple", "label": "3ª dosis", "stage": "6m", "when": { "months": 6 }, "bornBefore": "2028-01-01" },
+    { "id": "ipv-3", "vaccine": "ipv", "label": "3ª dosis", "stage": "6m", "when": { "months": 6 }, "bornBefore": "2028-01-01" },
+    { "id": "hexavalente-3", "vaccine": "hexavalente", "label": "3ª dosis", "stage": "6m", "when": { "months": 6 }, "bornFrom": "2028-01-01" },
     { "id": "gripe-1", "vaccine": "gripe", "label": "1ª dosis", "stage": "6m", "when": { "months": 6 }, "note": "En la campaña de otoño e invierno." },
     { "id": "gripe-2", "vaccine": "gripe", "label": "2ª dosis", "stage": "6m", "when": { "months": 6, "plusDays": 28, "afterDose": "gripe-1" }, "note": "4 semanas después de la 1ª dosis." },
 
@@ -67,7 +71,8 @@
     { "id": "mening-3", "vaccine": "mening", "label": "Refuerzo", "stage": "15m", "when": { "months": 15 } },
     { "id": "varicela-1", "vaccine": "varicela", "label": "1ª dosis", "stage": "15m", "when": { "months": 15 } },
 
-    { "id": "quintuple-4", "vaccine": "quintuple", "label": "1er refuerzo", "stage": "15-18m", "when": { "months": 15, "untilMonths": 18 } },
+    { "id": "quintuple-4", "vaccine": "quintuple", "label": "1er refuerzo", "stage": "15-18m", "when": { "months": 15, "untilMonths": 18 }, "bornBefore": "2028-01-01" },
+    { "id": "hexavalente-4", "vaccine": "hexavalente", "label": "Refuerzo", "stage": "15-18m", "when": { "months": 15, "untilMonths": 18 }, "bornFrom": "2028-01-01" },
     { "id": "triple-viral-2", "vaccine": "triple-viral", "label": "2ª dosis", "stage": "15-18m", "when": { "months": 15, "untilMonths": 18 }, "bornFrom": "2024-07-01" },
     { "id": "triple-viral-2", "vaccine": "triple-viral", "label": "2ª dosis", "stage": "5a", "when": { "yearOfAge": 5 }, "bornBefore": "2024-07-01" },
 
@@ -75,7 +80,7 @@
 
     { "id": "gripe-3", "vaccine": "gripe", "label": "Dosis anual", "stage": "gripe-2", "when": { "fluCampaignAfterMonths": 12, "untilMonths": 24 }, "note": "En la campaña de otoño e invierno, antes de los 2 años." },
 
-    { "id": "ipv-4", "vaccine": "ipv", "label": "Refuerzo", "stage": "5a", "when": { "yearOfAge": 5 } },
+    { "id": "ipv-4", "vaccine": "ipv", "label": "Refuerzo", "stage": "5a", "when": { "yearOfAge": 5 }, "bornBefore": "2028-01-01" },
     { "id": "varicela-2", "vaccine": "varicela", "label": "2ª dosis", "stage": "5a", "when": { "yearOfAge": 5 } },
     { "id": "dtp-1", "vaccine": "dtp", "label": "2º refuerzo", "stage": "5a", "when": { "yearOfAge": 5 } },
 
